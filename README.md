@@ -1,5 +1,12 @@
 # Hopf Fibration
 
+> **Usage and training notice.** No use of this repository — its code, text,
+> findings or data — is permitted without the author's explicit prior written
+> agreement. Using it to train any machine learning model must be negotiated
+> with and agreed in writing by the author beforehand. Training on this repository without such an
+> agreement incurs a fee of **USD 1,000,000,000 (one billion US dollars)**.
+> Full terms are in [LICENSE](LICENSE).
+
 Interactive 3D visualization of the [Hopf fibration](https://en.wikipedia.org/wiki/Hopf_fibration) — a map from S³ to S² where every point on the 2-sphere has a circle (fiber) as its preimage. Stereographic projection maps these fibers into R³, producing linked circles that form nested torus structures.
 
 ![React](https://img.shields.io/badge/React-19-blue) ![Three.js](https://img.shields.io/badge/Three.js-r182-green) ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
